@@ -1,2 +1,2 @@
 def list_keys():
-    return []
+    return ["pending"]
